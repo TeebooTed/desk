@@ -4,6 +4,8 @@
 
 <p align="center"><strong>A local personal dashboard for your projects, with a direct line to your Grok Bot.</strong></p>
 
+<p align="center">A project of nDessk</p>
+
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/TeebooTed/desk"></a>
   <img alt="Language: HTML" src="https://img.shields.io/github/languages/top/TeebooTed/desk">
